@@ -1,0 +1,2 @@
+# QtCore, QtGui and QtWidgets only; no separate OCR engine is required.
+PySide6-Essentials==6.10.2

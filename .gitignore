@@ -1,0 +1,55 @@
+# Python environments and generated caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Local credentials, preferences, and vocabulary
+.env
+.env.*
+!.env.example
+.secrets/
+secrets.json
+credentials.json
+credential.dpapi
+settings.json
+config.local.*
+api_key*
+api-key*
+vocabulary.json
+KanaLens-vocabulary*.csv
+
+# Packaging output
+build/
+dist/
+*.spec
+deliverables/
+*.zip
+
+# Transfer helpers and temporary local files
+.codex/
+.library*/
+_library*/
+library_file_transfer.py
+library_download.py
+library_upload.py
+*xattrs*.json
+*upload_manifest*.json
+upload/
+*.log
+*.tmp
+*.bak
+
+# Editor and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
